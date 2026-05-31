@@ -1,0 +1,435 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AgriGrow — Smart Precision Agriculture &amp; Agritech Platform</title>
+  <meta name="description"
+    content="AgriGrow delivers cutting-edge agritech solutions, including automated soil analytics, autonomous drone crop monitoring, precision irrigation, and greenhouse automation." />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+</head>
+
+<body>
+
+  <!-- Preloader -->
+  <div id="preloader">
+    <div class="preloader-inner">
+      <div style="display:flex; align-items:center; justify-content:center; gap:12px; margin-bottom:16px;">
+        <img src="logo.webp" alt="AgriGrow Logo" style="height:48px; width:auto; border-radius:var(--radius-sm);">
+      </div>
+      <div class="preloader-bar">
+        <div class="preloader-bar-fill"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Navbar -->
+  <nav class="navbar">
+    <a href="index.html" class="navbar-brand">
+      <img src="logo.webp" alt="AgriGrow Logo" style="height:36px; width:auto;">
+    </a>
+    <div class="navbar-links">
+      <a href="index.html" class="active">Home</a>
+      <a href="404.html">About Us</a>
+      <a href="404.html">IoT Sensors</a>
+      <a href="404.html">Services</a>
+      <a href="404.html">Crop Health</a>
+      <a href="404.html">Sustainability</a>
+      <a href="404.html">Contact</a>
+      <!-- Access Dropdown -->
+      <div style="display:flex; gap:10px; margin-left:14px;">
+        <a href="404.html" class="btn btn-ghost btn-sm"
+          style="padding:7px 16px; border-radius:var(--radius-pill);">Login</a>
+        <a href="404.html" class="btn btn-primary btn-sm"
+          style="padding:7px 16px; border-radius:var(--radius-pill);">Register</a>
+      </div>
+    </div>
+    <button class="navbar-mobile-toggle" id="mobileToggle" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+  <!-- Mobile Nav -->
+  <div class="navbar-mobile" id="mobileNav">
+    <a href="index.html">Home</a>
+    <a href="404.html">About Us</a>
+    <a href="404.html">IoT Sensors</a>
+    <a href="404.html">Services</a>
+    <a href="404.html">Crop Health</a>
+    <a href="404.html">Sustainability</a>
+    <a href="404.html">Contact</a>
+    <div class="mobile-access-section"
+      style="display:flex; flex-direction:column; gap:10px; padding:15px; border-top:1px solid rgba(255,255,255,0.05); margin-top:10px;">
+      <a href="404.html" class="btn btn-outline" style="width:100%; justify-content:center;">Login</a>
+      <a href="404.html" class="btn btn-primary" style="width:100%; justify-content:center;">Register</a>
+    </div>
+  </div>
+
+  <!-- HERO -->
+  <section class="hero" id="home">
+    <div class="hero-bg-grid"></div>
+    <div class="hero-orb hero-orb-1"></div>
+    <div class="hero-orb hero-orb-2"></div>
+
+    <div class="hero-content">
+      <div class="hero-label">
+        <span class="dot"></span>
+        Smart Agritech Solutions · Salem, India
+      </div>
+      <h1 class="hero-title">
+        Cultivating <span class="gradient-text">Precision</span><br>for a Sustainable Tomorrow
+      </h1>
+      <p class="hero-desc">
+        AgriGrow pioneers autonomous drone monitoring, AI-driven soil analytics, and automated irrigation system
+        automation — transforming modern farm operations into highly efficient and high-yield ecosystems.
+      </p>
+      <div class="hero-actions">
+        <a href="404.html" class="btn btn-primary btn-lg">Explore IoT Sensors ↗</a>
+        <a href="404.html" class="btn btn-outline btn-lg">Our Agritech Labs</a>
+      </div>
+    </div>
+
+    <div class="hero-visual">
+      <img src="hero_agri.webp" alt="AgriGrow Smart Farm Dashboard" class="hero-img active">
+      <img src="hero_agri_2.webp" alt="Smart Greenhouse Hydroponics" class="hero-img">
+      <img src="hero_agri_3.webp" alt="Agritech Analytics Dashboard" class="hero-img">
+    </div>
+  </section>
+
+  <!-- TICKER -->
+  <div class="ticker-wrap">
+    <div class="ticker-label">Agritech News &amp; Updates</div>
+    <div style="overflow:hidden;flex:1;">
+      <div class="ticker-track">
+        <span class="ticker-item">AI-powered irrigation systems reduce water usage by 42% in Salem district</span>
+        <span class="ticker-item">AgriGrow drone fleet completes mapping of 10,000 hectares of farmland</span>
+        <span class="ticker-item">New soil sensor nodes achieve 99.8% precision in NPK nutrient detection</span>
+        <span class="ticker-item">Predictive ML models increase harvest yield forecast accuracy to 95%</span>
+        <span class="ticker-item">Real-time pest detection module successfully deployed across partner
+          greenhouses</span>
+        <span class="ticker-item">Smart soil moisture sensors prevent crop stress in dry zones</span>
+        <span class="ticker-item">AI-powered irrigation systems reduce water usage by 42% in Salem district</span>
+        <span class="ticker-item">AgriGrow drone fleet completes mapping of 10,000 hectares of farmland</span>
+        <span class="ticker-item">New soil sensor nodes achieve 99.8% precision in NPK nutrient detection</span>
+        <span class="ticker-item">Predictive ML models increase harvest yield forecast accuracy to 95%</span>
+        <span class="ticker-item">Real-time pest detection module successfully deployed across partner
+          greenhouses</span>
+        <span class="ticker-item">Smart soil moisture sensors prevent crop stress in dry zones</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- STATS -->
+  <section class="section-sm" style="background:var(--bg-card);border-bottom:1px solid var(--border);">
+    <div class="container">
+      <div class="grid-4">
+        <div class="stat-block reveal">
+          <span class="stat-value" data-target="98" data-suffix="%">0%</span>
+          <span class="stat-label">Irrigation Water Saved</span>
+        </div>
+        <div class="stat-block reveal reveal-delay-1">
+          <span class="stat-value" data-target="15000" data-suffix="+">0+</span>
+          <span class="stat-label">Hectares Monitored</span>
+        </div>
+        <div class="stat-block reveal reveal-delay-2">
+          <span class="stat-value" data-target="450" data-suffix="+">0+</span>
+          <span class="stat-label">Partner Farms</span>
+        </div>
+        <div class="stat-block reveal reveal-delay-3">
+          <span class="stat-value" data-target="32" data-suffix="% Yield">0</span>
+          <span class="stat-label">Average Crop Yield Increase</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FEATURES -->
+  <section class="section" id="features">
+    <div class="container">
+      <div class="text-center reveal">
+        <div class="section-tag">Smart Agriculture Platform</div>
+        <h2 class="section-title">Core <span>Agritech</span> Capabilities</h2>
+        <p class="section-subtitle">End-to-end precision farming technology — from IoT soil analytics to autonomous
+          drone monitoring and AI-powered crop forecasting.</p>
+      </div>
+
+      <div class="grid-3" style="margin-top:56px;">
+        <div class="feature-card reveal">
+          <div class="card-icon">🌱</div>
+          <div class="feature-card-num">01</div>
+          <h3 class="card-title">Precision Irrigation</h3>
+          <p class="card-text">Automated water delivery driven by real-time soil moisture sensors, preventing crop water
+            stress while optimizing water resources.</p>
+        </div>
+        <div class="feature-card reveal reveal-delay-1">
+          <div class="card-icon">🛸</div>
+          <div class="feature-card-num">02</div>
+          <h3 class="card-title">Drone Multi-Spectral Imaging</h3>
+          <p class="card-text">Aerial surveillance mapping crop health, vigor indexes (NDVI), and soil erosion patterns
+            using autonomous multi-spectral imaging drones.</p>
+        </div>
+        <div class="feature-card reveal reveal-delay-2">
+          <div class="card-icon">🧪</div>
+          <div class="feature-card-num">03</div>
+          <h3 class="card-title">Soil Nutrient Analysis</h3>
+          <p class="card-text">Continuous tracking of NPK (Nitrogen, Phosphorus, Potassium), pH levels, and temperatures
+            to supply exact fertilizer requirements.</p>
+        </div>
+        <div class="feature-card reveal reveal-delay-1">
+          <div class="card-icon">🤖</div>
+          <div class="feature-card-num">04</div>
+          <h3 class="card-title">AI Crop Disease Diagnosis</h3>
+          <p class="card-text">Computer-vision powered leaf scanning to diagnose plant diseases, pest infestations, and
+            nutrient deficiencies on the spot.</p>
+        </div>
+        <div class="feature-card reveal reveal-delay-2">
+          <div class="card-icon">🌤️</div>
+          <div class="feature-card-num">05</div>
+          <h3 class="card-title">Microclimate Forecasting</h3>
+          <p class="card-text">Hyper-local weather telemetry and predictive modeling tailored to the microclimate of
+            your specific farm plots.</p>
+        </div>
+        <div class="feature-card reveal reveal-delay-3">
+          <div class="card-icon">📊</div>
+          <div class="feature-card-num">06</div>
+          <h3 class="card-title">Harvest Yield Prediction</h3>
+          <p class="card-text">Machine learning models analyzing historical data, weather patterns, and crop growth to
+            forecast harvest dates and output volumes.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="divider-gradient"></div>
+
+  <!-- HOW IT WORKS -->
+  <section class="section" id="how-it-works">
+    <div class="container">
+      <div class="grid-2" style="gap:64px;">
+        <div class="reveal">
+          <div class="section-tag">Smart Farming Pipeline</div>
+          <h2 class="section-title">From <span>Telemetry to Harvest</span></h2>
+          <p class="section-subtitle">Our integrated agritech pipeline automates monitoring and optimizes growth cycles
+            at every stage of cultivation.</p>
+
+          <div style="margin-top:40px;display:flex;flex-direction:column;gap:28px;">
+            <div style="display:flex;gap:20px;align-items:flex-start;">
+              <div class="step-number">1</div>
+              <div>
+                <h4 style="font-family:var(--font-heading);font-size:1rem;font-weight:600;margin-bottom:6px;">IoT
+                  Telemetry &amp; Observation</h4>
+                <p style="font-size:0.9rem;color:var(--text-secondary);line-height:1.7;">Wireless field sensors and
+                  drone operations gather real-time soil chemistry, ambient humidity, temperature, and crop image feeds.
+                </p>
+              </div>
+            </div>
+            <div style="display:flex;gap:20px;align-items:flex-start;">
+              <div class="step-number">2</div>
+              <div>
+                <h4 style="font-family:var(--font-heading);font-size:1rem;font-weight:600;margin-bottom:6px;">AI
+                  Analysis &amp; Alerting</h4>
+                <p style="font-size:0.9rem;color:var(--text-secondary);line-height:1.7;">Cloud servers run ML models to
+                  analyze moisture gradients and leaf color, generating immediate irrigation and nutrient optimization
+                  tasks.</p>
+              </div>
+            </div>
+            <div style="display:flex;gap:20px;align-items:flex-start;">
+              <div class="step-number">3</div>
+              <div>
+                <h4 style="font-family:var(--font-heading);font-size:1rem;font-weight:600;margin-bottom:6px;">Automated
+                  Field Actions</h4>
+                <p style="font-size:0.9rem;color:var(--text-secondary);line-height:1.7;">Smart irrigation valves,
+                  automated fertilizing systems, and drone sprayers trigger actions based on specific setpoints.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="reveal reveal-delay-2"
+          style="background:var(--bg-card);border:1px solid var(--border);border-radius:var(--radius-lg);padding:32px;">
+          <h4
+            style="font-family:var(--font-heading);font-size:1rem;font-weight:600;margin-bottom:20px;color:var(--text-secondary);">
+            Agritech Metrics</h4>
+          <div style="display:flex;flex-direction:column;gap:14px;">
+            <div>
+              <div
+                style="display:flex;justify-content:space-between;font-size:0.82rem;color:var(--text-secondary);margin-bottom:6px;">
+                <span>Soil Moisture Balance</span><span style="color:var(--primary);">98.5%</span></div>
+              <div style="height:6px;background:var(--border);border-radius:3px;overflow:hidden;">
+                <div style="height:100%;width:98.5%;background:var(--gradient-primary);border-radius:3px;"></div>
+              </div>
+            </div>
+            <div>
+              <div
+                style="display:flex;justify-content:space-between;font-size:0.82rem;color:var(--text-secondary);margin-bottom:6px;">
+                <span>Nitrogen Optimization</span><span style="color:var(--secondary-light);">94.2%</span></div>
+              <div style="height:6px;background:var(--border);border-radius:3px;overflow:hidden;">
+                <div
+                  style="height:100%;width:94.2%;background:linear-gradient(135deg,#7c3aed,#a78bfa);border-radius:3px;">
+                </div>
+              </div>
+            </div>
+            <div>
+              <div
+                style="display:flex;justify-content:space-between;font-size:0.82rem;color:var(--text-secondary);margin-bottom:6px;">
+                <span>Water Efficiency</span><span style="color:var(--accent);">99.1%</span></div>
+              <div style="height:6px;background:var(--border);border-radius:3px;overflow:hidden;">
+                <div
+                  style="height:100%;width:99.1%;background:linear-gradient(135deg,#06b6d4,#0ea5e9);border-radius:3px;">
+                </div>
+              </div>
+            </div>
+            <div>
+              <div
+                style="display:flex;justify-content:space-between;font-size:0.82rem;color:var(--text-secondary);margin-bottom:6px;">
+                <span>Pest/Disease Containment</span><span style="color:var(--accent2);">96.6%</span></div>
+              <div style="height:6px;background:var(--border);border-radius:3px;overflow:hidden;">
+                <div
+                  style="height:100%;width:96.6%;background:linear-gradient(135deg,#f59e0b,#fbbf24);border-radius:3px;">
+                </div>
+              </div>
+            </div>
+            <div>
+              <div
+                style="display:flex;justify-content:space-between;font-size:0.82rem;color:var(--text-secondary);margin-bottom:6px;">
+                <span>Crop Health Score</span><span style="color:#22c55e;">97.8%</span></div>
+              <div style="height:6px;background:var(--border);border-radius:3px;overflow:hidden;">
+                <div
+                  style="height:100%;width:97.8%;background:linear-gradient(135deg,#22c55e,#4ade80);border-radius:3px;">
+                </div>
+              </div>
+            </div>
+          </div>
+          <div
+            style="margin-top:24px;padding:16px;background:var(--bg-glass2);border:1px solid var(--border);border-radius:var(--radius-sm);text-align:center;">
+            <div style="font-size:0.8rem;color:var(--text-muted);margin-bottom:4px;">Overall Farm Productivity Index
+            </div>
+            <div
+              style="font-size:2.5rem;font-weight:800;font-family:var(--font-heading);background:var(--gradient-primary);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;">
+              97.2%</div>
+            <div style="font-size:0.8rem;color:#22c55e;">↑ Sustainable cultivation tier</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- APPLICATION AREAS -->
+  <section class="section"
+    style="background:var(--bg-card);border-top:1px solid var(--border);border-bottom:1px solid var(--border);">
+    <div class="container">
+      <div class="text-center reveal">
+        <div class="section-tag">Agricultural Domains</div>
+        <h2 class="section-title">Smart Agriculture <span>Cultivation Areas</span></h2>
+      </div>
+      <div class="grid-4" style="margin-top:48px;">
+        <div class="card reveal" style="text-align:center;">
+          <div style="font-size:2.5rem;margin-bottom:14px;">🏡</div>
+          <h3 class="card-title">Greenhouse Automation</h3>
+          <p class="card-text">Automated climate control systems regulating humidity, CO2 levels, and shades to sustain
+            perfect growth conditions year-round.</p>
+        </div>
+        <div class="card reveal reveal-delay-1" style="text-align:center;">
+          <div style="font-size:2.5rem;margin-bottom:14px;">🚜</div>
+          <h3 class="card-title">Precision Open-Fields</h3>
+          <p class="card-text">Autonomous drones and IoT soil moisture trackers controlling smart irrigation networks
+            across hundreds of acres.</p>
+        </div>
+        <div class="card reveal reveal-delay-2" style="text-align:center;">
+          <div style="font-size:2.5rem;margin-bottom:14px;">⛲</div>
+          <h3 class="card-title">Hydroponics &amp; Vertical</h3>
+          <p class="card-text">Precise nutrient dosing and LED lighting automation systems designed to maximize vertical
+            farming spaces and yields.</p>
+        </div>
+        <div class="card reveal reveal-delay-3" style="text-align:center;">
+          <div style="font-size:2.5rem;margin-bottom:14px;">💧</div>
+          <h3 class="card-title">Water Conservation</h3>
+          <p class="card-text">Smart rain water harvesting integration and evaporation tracking ensuring maximum yield
+            with minimal water wastage.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="container-wide">
+      <div class="footer-grid">
+        <div>
+          <div style="display:flex; align-items:center; gap:10px; margin-bottom:14px;">
+            <img src="logo.webp" alt="AgriGrow Logo" style="height:40px; width:auto; border-radius:var(--radius-sm);">
+          </div>
+          <p class="footer-desc">Pioneering smart precision agriculture at the intersection of AI, IoT telemetry, and
+            autonomous automation.</p>
+          <p style="font-size:0.82rem;color:var(--text-muted);margin-bottom:16px;">📍 Stackly Office, Salem, India</p>
+          <div class="footer-socials">
+            <a href="404.html" class="footer-social-btn" title="Twitter">𝕏</a>
+            <a href="404.html" class="footer-social-btn" title="LinkedIn">in</a>
+            <a href="404.html" class="footer-social-btn" title="GitHub">⌥</a>
+            <a href="404.html" class="footer-social-btn" title="YouTube">▶</a>
+          </div>
+        </div>
+        <div>
+          <div class="footer-col-title">Agritech</div>
+          <div class="footer-links">
+            <a href="404.html">IoT Sensors</a>
+            <a href="404.html">Drone Operations</a>
+            <a href="404.html">Crop Health Analytics</a>
+            <a href="404.html">Sustainability</a>
+          </div>
+        </div>
+        <div>
+          <div class="footer-col-title">Company</div>
+          <div class="footer-links">
+            <a href="404.html">About Us</a>
+            <a href="404.html">Contact</a>
+            <a href="404.html">Farmer Dashboard</a>
+            <a href="404.html">Partner Login</a>
+          </div>
+        </div>
+        <div>
+          <div class="footer-col-title">Legal &amp; Certs</div>
+          <div class="footer-links">
+            <a href="404.html">Privacy Policy</a>
+            <a href="404.html">Terms of Service</a>
+            <a href="404.html">Organic Certifications</a>
+            <a href="404.html">Water Safety Standard</a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 AgriGrow Smart Farming. All rights reserved.</span>
+        <span>Built with ♥ in Salem, India</span>
+      </div>
+    </div>
+  </footer>
+
+  <button id="scrollTop" aria-label="Scroll to top">↑</button>
+  <script src="js/main.js"></script>
+  <script>
+    // Dropdown toggle on click for touch devices
+    const dropdownTrigger = document.getElementById('dropdownTrigger');
+    const navDropdown = document.getElementById('navDropdown');
+    if (dropdownTrigger) {
+      dropdownTrigger.addEventListener('click', (e) => {
+        e.stopPropagation();
+        navDropdown.classList.toggle('open');
+      });
+      document.addEventListener('click', () => navDropdown.classList.remove('open'));
+    }
+
+    // Hero image slideshow
+    const heroImages = document.querySelectorAll('.hero-img');
+    if (heroImages.length > 1) {
+      let currentHeroIndex = 0;
+      setInterval(() => {
+        heroImages[currentHeroIndex].classList.remove('active');
+        currentHeroIndex = (currentHeroIndex + 1) % heroImages.length;
+        heroImages[currentHeroIndex].classList.add('active');
+      }, 2000);
+    }
+  </script>
+</body>
+
+</html>

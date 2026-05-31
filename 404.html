@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Page Not Found — AgriGrow</title>
+  <meta name="description" content="The page you are looking for does not exist on AgriGrow." />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+  <style>
+    .error-section {
+      min-height: 70vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: calc(var(--nav-height) + 60px) 5% 80px;
+      position: relative;
+      overflow: hidden;
+      background: var(--gradient-hero);
+    }
+    .error-container {
+      position: relative;
+      z-index: 2;
+      max-width: 600px;
+      margin: 0 auto;
+    }
+    .error-code {
+      font-family: var(--font-heading);
+      font-size: clamp(5rem, 15vw, 8rem);
+      font-weight: 900;
+      line-height: 1;
+      background: var(--gradient-primary);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+      margin-bottom: 20px;
+      letter-spacing: -0.05em;
+    }
+    .error-title {
+      font-family: var(--font-heading);
+      font-size: clamp(1.8rem, 4vw, 2.5rem);
+      font-weight: 700;
+      margin-bottom: 16px;
+      color: var(--text-primary);
+    }
+    .error-desc {
+      font-size: 1.05rem;
+      color: var(--text-secondary);
+      line-height: 1.7;
+      margin-bottom: 40px;
+    }
+    .error-actions {
+      display: flex;
+      gap: 16px;
+      justify-content: center;
+      flex-wrap: wrap;
+    }
+  </style>
+</head>
+<body>
+
+<!-- Preloader -->
+<div id="preloader">
+  <div class="preloader-inner">
+    <div style="display:flex; align-items:center; justify-content:center; gap:12px; margin-bottom:16px;">
+      <img src="logo.webp" alt="AgriGrow Logo" style="height:48px; width:auto; border-radius:var(--radius-sm);">
+    </div>
+    <div class="preloader-bar"><div class="preloader-bar-fill"></div></div>
+  </div>
+</div>
+
+<!-- Navbar -->
+<nav class="navbar">
+  <a href="index.html" class="navbar-brand">
+    <img src="logo.webp" alt="AgriGrow Logo" style="height:36px; width:auto;">
+  </a>
+  <div class="navbar-links">
+    <a href="index.html">Home</a>
+    <a href="404.html">About Us</a>
+    <a href="404.html">IoT Sensors</a>
+    <a href="404.html">Services</a>
+    <a href="404.html">Crop Health</a>
+    <a href="404.html">Sustainability</a>
+    <a href="404.html">Contact</a>
+    <!-- Access Dropdown -->
+    <div style="display:flex; gap:10px; margin-left:14px;">
+      <a href="404.html" class="btn btn-ghost btn-sm" style="padding:7px 16px; border-radius:var(--radius-pill);">Login</a>
+      <a href="404.html" class="btn btn-primary btn-sm" style="padding:7px 16px; border-radius:var(--radius-pill);">Register</a>
+    </div>
+  </div>
+  <button class="navbar-mobile-toggle" id="mobileToggle" aria-label="Toggle menu">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<!-- Mobile Nav -->
+<div class="navbar-mobile" id="mobileNav">
+  <a href="index.html">Home</a>
+  <a href="404.html">About Us</a>
+  <a href="404.html">IoT Sensors</a>
+  <a href="404.html">Services</a>
+  <a href="404.html">Crop Health</a>
+  <a href="404.html">Sustainability</a>
+  <a href="404.html">Contact</a>
+  <div class="mobile-access-section" style="display:flex; flex-direction:column; gap:10px; padding:15px; border-top:1px solid rgba(255,255,255,0.05); margin-top:10px;">
+    <a href="404.html" class="btn btn-outline" style="width:100%; justify-content:center;">Login</a>
+    <a href="404.html" class="btn btn-primary" style="width:100%; justify-content:center;">Register</a>
+  </div>
+</div>
+
+<!-- 404 Error Section -->
+<section class="error-section">
+  <div class="hero-bg-grid"></div>
+  <div class="hero-orb hero-orb-1" style="top:10%; right:10%;"></div>
+  <div class="hero-orb hero-orb-2" style="bottom:10%; left:10%;"></div>
+
+  <div class="error-container">
+    <div class="error-code">404</div>
+    <h1 class="error-title">This Field is Uncultivated</h1>
+    <p class="error-desc">
+      The plot or page you are looking for has not been seeded, or has been moved to another location. Let's get you back on track!
+    </p>
+    <div class="error-actions">
+      <a href="#" class="btn btn-outline btn-lg" onclick="window.history.length > 1 ? window.history.back() : window.location.href='index.html'; return false;">← Go Back</a>
+      <a href="index.html" class="btn btn-primary btn-lg">Return Home ↗</a>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="container-wide">
+    <div class="footer-grid">
+      <div>
+        <div style="display:flex; align-items:center; gap:10px; margin-bottom:14px;">
+          <img src="logo.webp" alt="AgriGrow Logo" style="height:40px; width:auto; border-radius:var(--radius-sm);">
+        </div>
+        <p class="footer-desc">Pioneering smart precision agriculture at the intersection of AI, IoT telemetry, and autonomous automation.</p>
+        <p style="font-size:0.82rem;color:var(--text-muted);margin-bottom:16px;">📍 Stackly Office, Salem, India</p>
+        <div class="footer-socials">
+          <a href="404.html" class="footer-social-btn" title="Twitter">𝕏</a>
+          <a href="404.html" class="footer-social-btn" title="LinkedIn">in</a>
+          <a href="404.html" class="footer-social-btn" title="GitHub">⌥</a>
+          <a href="404.html" class="footer-social-btn" title="YouTube">▶</a>
+        </div>
+      </div>
+      <div>
+        <div class="footer-col-title">Agritech</div>
+        <div class="footer-links">
+          <a href="404.html">IoT Sensors</a>
+          <a href="404.html">Drone Operations</a>
+          <a href="404.html">Crop Health Analytics</a>
+          <a href="404.html">Sustainability</a>
+        </div>
+      </div>
+      <div>
+        <div class="footer-col-title">Company</div>
+        <div class="footer-links">
+          <a href="404.html">About Us</a>
+          <a href="404.html">Contact</a>
+          <a href="404.html">Farmer Dashboard</a>
+          <a href="404.html">Partner Login</a>
+        </div>
+      </div>
+      <div>
+        <div class="footer-col-title">Legal &amp; Certs</div>
+        <div class="footer-links">
+          <a href="404.html">Privacy Policy</a>
+          <a href="404.html">Terms of Service</a>
+          <a href="404.html">Organic Certifications</a>
+          <a href="404.html">Water Safety Standard</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 AgriGrow Smart Farming. All rights reserved.</span>
+      <span>Built with ♥ in Salem, India</span>
+    </div>
+  </div>
+</footer>
+
+<button id="scrollTop" aria-label="Scroll to top">↑</button>
+<script src="js/main.js"></script>
+<script>
+  // Dropdown toggle on click for touch devices
+  const dropdownTrigger = document.getElementById('dropdownTrigger');
+  const navDropdown = document.getElementById('navDropdown');
+  if (dropdownTrigger) {
+    dropdownTrigger.addEventListener('click', (e) => {
+      e.stopPropagation();
+      navDropdown.classList.toggle('open');
+    });
+    document.addEventListener('click', () => navDropdown.classList.remove('open'));
+  }
+</script>
+</body>
+</html>
