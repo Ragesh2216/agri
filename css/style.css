@@ -14,8 +14,8 @@
   --accent: #06b6d4;
   --accent2: #b45309;
 
-  --bg-dark: #ffffff;
-  --bg-card: #f8fafc;
+  --bg-dark: #dbeafe;
+  --bg-card: #ffffff;
   --bg-glass: rgba(255,255,255,0.85);
   --bg-glass2: rgba(37,99,235,0.07);
 
@@ -70,7 +70,7 @@ input, textarea, select { font-family: inherit; }
 /* ── Preloader ──────────────────────────────────────── */
 #preloader {
   position: fixed; inset: 0;
-  background: #ffffff;
+  background: var(--bg-dark);
   display: flex; align-items: center; justify-content: center;
   z-index: 9999;
   transition: opacity 0.5s ease, visibility 0.5s ease;
